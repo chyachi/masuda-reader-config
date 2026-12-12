@@ -1,0 +1,15 @@
+{
+  "client_id": "https://chyachi.github.io/masuda-reader-config/client-metadata.json",
+  "client_name": "Masuda Reader",
+  "grant_types": [
+    "authorization_code"
+  ],
+  "redirect_uris": [
+    "http://127.0.0.1:47831/callback"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "anond.hatelabo.jp/entries:read",
+  "token_endpoint_auth_method": "none"
+}
