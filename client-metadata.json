@@ -10,6 +10,6 @@
   "response_types": [
     "code"
   ],
-  "scope": "anond.hatelabo.jp/entries:read",
+  "scope": "anond.hatelabo.jp/entries:read anond.hatelabo.jp/entries:write",
   "token_endpoint_auth_method": "none"
 }
